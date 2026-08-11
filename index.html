@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#6fcf97">
+
+    <title>Antes de salir 🏠</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- LOGO -->
+        <header class="header">
+            <div class="logo">
+                🏠
+            </div>
+
+            <h1>Antes de salir</h1>
+
+            <p>
+                Comprueba que todo está apagado
+            </p>
+        </header>
+
+
+        <!-- PROGRESO -->
+        <section class="progress-section">
+
+            <div class="progress-text">
+                <span>Progreso</span>
+                <span id="progress-text">0 / 7</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+        </section>
+
+
+        <!-- LISTA -->
+        <section class="checklist">
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">💡</span>
+                    <span>Luces apagadas</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar luces como comprobadas"
+                    data-task="luces">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🍲</span>
+                    <span>Cocina apagada</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar cocina como comprobada"
+                    data-task="cocina">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🔥</span>
+                    <span>Tostadora desenchufada</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar tostadora como comprobada"
+                    data-task="tostadora">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">📺</span>
+                    <span>Televisión apagada</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar televisión como comprobada"
+                    data-task="television">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">💻</span>
+                    <span>Ordenador apagado</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar ordenador como comprobado"
+                    data-task="ordenador">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🌡️</span>
+                    <span>Ventanas cerradas</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar ventanas como comprobada"
+                    data-task="ventanas">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🚰</span>
+                    <span>Grifos cerrados</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar grifos como comprobados"
+                    data-task="grifos">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🔌</span>
+                    <span>Enchufes comprobados</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar enchufes como comprobados"
+                    data-task="enchufes">
+
+                    <span></span>
+
+                </button>
+            </div>
+            
+            <div class="task">
+                <div class="task-info">
+                    <span class="emoji">🔑</span>
+                    <span>Puerta cerrada</span>
+                </div>
+
+                <button
+                    class="switch"
+                    aria-label="Marcar casa cerrada"
+                    data-task="puerta">
+
+                    <span></span>
+
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE FINAL -->
+        <section
+            id="success-message"
+            class="success-message">
+
+            <div>🎉</div>
+
+            <h2>¡Todo comprobado!</h2>
+
+            <p>
+                Ya puedes salir tranquilo/a.
+            </p>
+
+        </section>
+
+
+        <!-- BOTÓN REINICIAR -->
+        <button
+            id="reset-button"
+            class="reset-button">
+
+            🔄 Reiniciar lista
+
+        </button>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
